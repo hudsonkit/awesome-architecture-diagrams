@@ -100,6 +100,11 @@
           "name": "Excalidraw",
           "url": "https://github.com/excalidraw/excalidraw",
           "description": "Open-source whiteboard with a hand-drawn style for sketching systems and collaborating on early designs."
+        },
+        {
+          "name": "JustSVG",
+          "url": "https://github.com/lwxyfer/justsvg",
+          "description": "Browser editor for architecture diagrams and flowcharts that imports and exports SVG with editable text and groups."
         }
       ]
     },
