@@ -29,6 +29,7 @@ Author diagrams in text or a programming language, then render them for document
 - [D2](https://d2lang.com/) - Declarative diagram language with nested containers, multiple layout engines, and a local CLI.
 - [Diagrams](https://diagrams.mingrammer.com/) - Python library for cloud and on-premises architecture diagrams using provider node types and Graphviz rendering.
 - [Graphviz](https://graphviz.org/) - Graph visualization tools that lay out and render DOT descriptions of nodes, edges, and clusters.
+- [iso-topology](https://github.com/NexusFox88/iso-topology) - Renders plan and isometric views from one YAML project and checks whether an edit moved existing nodes or changed connections.
 - [Mermaid](https://mermaid.ai/open-source/intro/) - Text-based diagramming library for flowcharts, sequence diagrams, and other diagram types embedded in documentation.
 - [PlantUML](https://plantuml.com/) - Text-based UML and related diagrams, including component, deployment, and sequence diagrams.
 

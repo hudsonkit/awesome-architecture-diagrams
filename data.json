@@ -38,6 +38,11 @@
           "description": "Graph visualization tools that lay out and render DOT descriptions of nodes, edges, and clusters."
         },
         {
+          "name": "iso-topology",
+          "url": "https://github.com/NexusFox88/iso-topology",
+          "description": "Renders plan and isometric views from one YAML project and checks whether an edit moved existing nodes or changed connections."
+        },
+        {
           "name": "Mermaid",
           "url": "https://mermaid.ai/open-source/intro/",
           "description": "Text-based diagramming library for flowcharts, sequence diagrams, and other diagram types embedded in documentation."
